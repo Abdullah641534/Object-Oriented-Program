@@ -84,5 +84,6 @@ namespace JOJO_Coffee_Management_System.Menu
             _menuItems.Clear();
             _repo.SaveMenu(_menuItems);
         }
+      
     }
 }
