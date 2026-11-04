@@ -1,0 +1,7 @@
+Abdullah|0|Lost
+Abdullah|70|Won
+Abdullah|30|Lost
+Abdullah|30|Lost
+Abdullah|30|Lost
+Hassan|30|Lost
+hero|30|Lost

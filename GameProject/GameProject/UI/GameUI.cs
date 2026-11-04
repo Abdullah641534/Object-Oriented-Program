@@ -2,6 +2,7 @@ using GameProject.Models;
 using GameProject.Services;
 using System;
 using System.Collections.Generic;
+using System.Data;
 
 namespace GameProject.UI
 {
@@ -119,8 +120,46 @@ namespace GameProject.UI
         {
             // STUDENT TODO (UI task): explain attack, healing, winning, losing,
             // and scoring here. Clear the screen first and call Pause() last.
-            Console.WriteLine("\nInstructions have not been completed yet.");
-            Pause();
+            
+            while (true)
+            {
+                Console.Clear();
+                Console.WriteLine("Instruction");
+                Console.WriteLine("1.Player Attack");
+                Console.WriteLine("2.Healing Portion");
+                Console.WriteLine("3.Winning");
+                Console.WriteLine("4.Losing");
+                Console.WriteLine("5.Scoring");
+                Console.Write("Enter Option: ");
+                int option = int.Parse(Console.ReadLine());
+                if (option == 1)
+                {
+                    Console.WriteLine("First Player have Attack Power and use power to damage Monster.");
+                    Console.WriteLine("Suppose You use 17% attack power and take damage monster.So Monster health 10% decrease and PLayer health decrease 7%");
+                }
+                else if (option == 2)
+                {
+                    Console.WriteLine("You have 3 healing potion.if Your health 30% and use 1 healing potion. So health increase 25%.");
+                    Console.WriteLine("If health 100% and use healing potion.So health decrease 10%.");
+                }
+                else if (option == 3)
+                {
+                    Console.WriteLine("You destroy Monsters.You are winner.");
+                }
+                else if (option == 4)
+                {
+                    Console.WriteLine("Monsters destroy you.You are loser");
+                }
+                else if (option == 5)
+                {
+                    Console.WriteLine("If you destroy 1st Monster you score increase 10%.If you destroy 2nd Monster you score increase 20%.");
+                }
+                else
+                {
+                    break;
+                }
+                Pause();
+            }
         }
 
         private void Pause()
