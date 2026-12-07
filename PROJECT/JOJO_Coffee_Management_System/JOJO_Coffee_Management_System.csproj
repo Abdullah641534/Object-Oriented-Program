@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" Condition="false" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6B55C58B-3A72-4D5D-9B1D-1C1F47C22A11}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>JOJO_Coffee_Management_System</RootNamespace>
+    <AssemblyName>JOJO_Coffee_Management_System</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="Admin\AdminModel.cs" />
+    <Compile Include="Admin\AdminRepo.cs" />
+    <Compile Include="Admin\AdminService.cs" />
+    <Compile Include="Admin\AdminUI.cs" />
+    <Compile Include="User\UserModel.cs" />
+    <Compile Include="User\UserRepo.cs" />
+    <Compile Include="User\UserService.cs" />
+    <Compile Include="User\UserUI.cs" />
+    <Compile Include="Menu\MenuModel.cs" />
+    <Compile Include="Menu\MenuRepo.cs" />
+    <Compile Include="Menu\MenuService.cs" />
+    <Compile Include="Menu\MenuUI.cs" />
+    <Compile Include="Bill\BillModel.cs" />
+    <Compile Include="Bill\BillRepo.cs" />
+    <Compile Include="Bill\BillService.cs" />
+    <Compile Include="Bill\BillUI.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

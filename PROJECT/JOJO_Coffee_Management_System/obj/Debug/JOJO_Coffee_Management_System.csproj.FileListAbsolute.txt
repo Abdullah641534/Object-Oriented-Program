@@ -1,0 +1,6 @@
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\bin\Debug\JOJO_Coffee_Management_System.exe
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\bin\Debug\JOJO_Coffee_Management_System.pdb
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\obj\Debug\JOJO_Coffee_Management_System.csproj.AssemblyReference.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\obj\Debug\JOJO_Coffee_Management_System.csproj.CoreCompileInputs.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\obj\Debug\JOJO_Coffee_Management_System.exe
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\obj\Debug\JOJO_Coffee_Management_System.pdb

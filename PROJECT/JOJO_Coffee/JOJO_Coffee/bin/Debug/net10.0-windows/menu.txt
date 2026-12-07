@@ -1,0 +1,12 @@
+Latte
+500
+Cold Coffee
+100
+Espresso
+2000
+Americano
+2300
+Cappuccino
+3000
+Cappuccino
+3000

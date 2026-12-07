@@ -1,0 +1,7 @@
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\bin\Debug\task1.exe.config
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\bin\Debug\task1.exe
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\bin\Debug\task1.pdb
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\obj\Debug\task1.csproj.AssemblyReference.cache
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\obj\Debug\task1.csproj.CoreCompileInputs.cache
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\obj\Debug\task1.exe
+D:\Abdullah sajjad\Semester 2\OOP\Week6 Task\task1\task1\obj\Debug\task1.pdb

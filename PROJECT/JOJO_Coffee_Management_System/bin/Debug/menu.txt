@@ -1,0 +1,5 @@
+1|Espresso|200
+2|Latte|250
+3|Cappuccino|300
+4|Mocha|280
+5|Americano|220

@@ -1,0 +1,355 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\user\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\user\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\user\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\user\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\admin\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\admin\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\admin\\adminrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\admin\\adminrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\jojo_coffee\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\jojo_coffee\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D22D22AB-9CEA-4666-BC88-3411279D2CEE}|JOJO_Coffee\\JOJO_Coffee.csproj|D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\jojo_coffee\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D22D22AB-9CEA-4666-BC88-3411279D2CEE}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\forms\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D22D22AB-9CEA-4666-BC88-3411279D2CEE}|JOJO_Coffee\\JOJO_Coffee.csproj|D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\jojo_coffee\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D22D22AB-9CEA-4666-BC88-3411279D2CEE}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\menu\\menuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\menu\\menuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\user\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\user\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\menu\\menurepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\menu\\menurepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\menu\\menumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\menu\\menumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\jojo_coffee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\jojo_coffee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\bill\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\bill\\billservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\bill\\billrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\bill\\billrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\bill\\billmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\bill\\billmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|d:\\abdullah sajjad\\semester 2\\oop\\project\\jojo_coffee\\jojo_coffee\\admin\\adminmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD1221A0-064A-C22B-965E-BA5BBD0F7687}|JOJO_Coffee\\JOJO_Coffee.csproj|solutionrelative:jojo_coffee\\admin\\adminmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\User\\UserRepo.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\User\\UserRepo.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\User\\UserRepo.cs",
+              "RelativeToolTip": "JOJO_Coffee\\User\\UserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:45:49.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\User\\UserService.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\User\\UserService.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\User\\UserService.cs",
+              "RelativeToolTip": "JOJO_Coffee\\User\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:45:58.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\AdminForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\AdminForm.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\AdminForm.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:19:04.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\MainForm.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\MainForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:09:04.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserForm.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\UserForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\UserForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\UserForm.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\UserForm.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAUwA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:16:28.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Admin\\AdminService.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Admin\\AdminService.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Admin\\AdminService.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Admin\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:15:16.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminRepo.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Admin\\AdminRepo.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Admin\\AdminRepo.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Admin\\AdminRepo.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Admin\\AdminRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:15:02.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserForm.cs [Design]",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\UserForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\UserForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\UserForm.cs [Design]",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\UserForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:28:10.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\AdminForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\AdminForm.cs [Design]",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:38:06.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminForm.cs [Design]",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\AdminForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\AdminForm.cs [Design]",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\AdminForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:50:33.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserForm.Designer.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\UserForm.Designer.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\UserForm.Designer.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\UserForm.Designer.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\UserForm.Designer.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwDUBAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:24:49.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Forms\\MainForm.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Forms\\MainForm.cs [Design]",
+              "RelativeToolTip": "JOJO_Coffee\\Forms\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:08:34.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MenuService.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Menu\\MenuService.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Menu\\MenuService.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Menu\\MenuService.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Menu\\MenuService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwFUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:44:34.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\User\\UserModel.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\User\\UserModel.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\User\\UserModel.cs",
+              "RelativeToolTip": "JOJO_Coffee\\User\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:45:38.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MenuRepo.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Menu\\MenuRepo.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Menu\\MenuRepo.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Menu\\MenuRepo.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Menu\\MenuRepo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:44:22.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MenuModel.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Menu\\MenuModel.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Menu\\MenuModel.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Menu\\MenuModel.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Menu\\MenuModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:44:12.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JOJO_Coffee.csproj",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\JOJO_Coffee.csproj",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\JOJO_Coffee.csproj",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\JOJO_Coffee.csproj",
+              "RelativeToolTip": "JOJO_Coffee\\JOJO_Coffee.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T12:12:21.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BillService.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Bill\\BillService.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Bill\\BillService.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Bill\\BillService.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Bill\\BillService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA2wB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:43:03.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BillRepo.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Bill\\BillRepo.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Bill\\BillRepo.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Bill\\BillRepo.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Bill\\BillRepo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:42:53.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BillModel.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Bill\\BillModel.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Bill\\BillModel.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Bill\\BillModel.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Bill\\BillModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:42:43.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminModel.cs",
+              "DocumentMoniker": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Admin\\AdminModel.cs",
+              "RelativeDocumentMoniker": "JOJO_Coffee\\Admin\\AdminModel.cs",
+              "ToolTip": "D:\\Abdullah sajjad\\Semester 2\\OOP\\PROJECT\\JOJO_Coffee\\JOJO_Coffee\\Admin\\AdminModel.cs",
+              "RelativeToolTip": "JOJO_Coffee\\Admin\\AdminModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T12:13:56.065Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

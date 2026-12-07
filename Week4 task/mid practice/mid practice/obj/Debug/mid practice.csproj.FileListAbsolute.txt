@@ -1,0 +1,7 @@
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\bin\Debug\mid practice.exe.config
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\bin\Debug\mid practice.exe
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\bin\Debug\mid practice.pdb
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\obj\Debug\mid practice.csproj.AssemblyReference.cache
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\obj\Debug\mid practice.csproj.CoreCompileInputs.cache
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\obj\Debug\mid practice.exe
+D:\Abdullah sajjad\Semester 2\OOP\Week4 task\mid practice\mid practice\obj\Debug\mid practice.pdb
