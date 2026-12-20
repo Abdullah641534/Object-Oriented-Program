@@ -494,33 +494,57 @@ namespace Space_Shooter
         }
 
         // ENEMY MOVEMENT
-        private void EnemyMovementTimer_Tick(
-            object sender, EventArgs e)
+
+        // ENEMY MOVEMENT
+        private void EnemyMovementTimer_Tick(object sender, EventArgs e)
         {
             if (gameOver || stageCompleted)
                 return;
 
-            if (picEnemy1.Visible)
-                picEnemy1.Left += enemySpeed * enemyDirection;
+            int leftLimit = 0;
+            int rightLimit = this.ClientSize.Width;
 
-            if (picEnemy2.Visible)
-                picEnemy2.Left += enemySpeed * enemyDirection;
+            // Check all visible enemies before moving
+            bool hitBoundary = false;
 
-            if (picEnemy3.Visible)
-                picEnemy3.Left += enemySpeed * enemyDirection;
-
-            if (picEnemy4.Visible)
-                picEnemy4.Left += enemySpeed * enemyDirection;
-
-            if (picEnemy5.Visible)
-                picEnemy5.Left += enemySpeed * enemyDirection;
-
-            if (picEnemy5.Right >= this.ClientSize.Width ||
-                picEnemy1.Left <= 0)
+            PictureBox[] enemies =
             {
+        picEnemy1,
+        picEnemy2,
+        picEnemy3,
+        picEnemy4,
+        picEnemy5
+    };
+
+            foreach (PictureBox enemy in enemies)
+            {
+                if (!enemy.Visible)
+                    continue;
+
+                int nextLeft = enemy.Left + (enemySpeed * enemyDirection);
+
+                if (nextLeft < leftLimit ||
+                    nextLeft + enemy.Width > rightLimit)
+                {
+                    hitBoundary = true;
+                    break;
+                }
+            }
+
+            // Reverse direction at boundary
+            if (hitBoundary)
                 enemyDirection *= -1;
+
+            // Move all visible enemies
+            foreach (PictureBox enemy in enemies)
+            {
+                if (enemy.Visible)
+                {
+                    enemy.Left += enemySpeed * enemyDirection;
+                }
             }
         }
+
 
         // ENEMY BULLET TIMER
         private void EnemyBulletTimer_Tick(
