@@ -1,0 +1,11 @@
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\bin\Debug\Space_Shooter.exe.config
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\bin\Debug\Space_Shooter.exe
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\bin\Debug\Space_Shooter.pdb
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.csproj.AssemblyReference.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.Form1.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.Forms.GameForm.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.Properties.Resources.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.csproj.GenerateResource.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.csproj.CoreCompileInputs.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.exe
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space_Shooter\Space_Shooter\obj\Debug\Space_Shooter.pdb

@@ -1,0 +1,38 @@
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Space Shooter.exe.config
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Space Shooter.exe
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Space Shooter.pdb
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space Shooter.csproj.AssemblyReference.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space_Shooter.frmMainMenu.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space_Shooter.Stage1.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space_Shooter.Properties.Resources.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space Shooter.csproj.GenerateResource.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space Shooter.csproj.CoreCompileInputs.cache
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space Shooter.exe
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space Shooter.pdb
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space_Shooter.Stage2.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space_Shooter.Stage3.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space_Shooter.ResultForm.resources
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Music\Beyond_the_Gravity_Well.mp3
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Asio.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Core.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Midi.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Wasapi.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.WinForms.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.WinMM.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\System.Security.AccessControl.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\System.Security.Principal.Windows.dll
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Microsoft.Win32.Registry.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Asio.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Core.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Midi.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.Wasapi.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.WinForms.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\NAudio.WinMM.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\System.Security.AccessControl.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\System.Security.Principal.Windows.xml
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\obj\Debug\Space Sh.869F39FB.Up2Date
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Music\BlastSound.wav
+D:\Abdullah sajjad\Semester 2\OOP\PROJECT\Space Shooter\Space Shooter\bin\Debug\Music\FinalBlastSound.wav

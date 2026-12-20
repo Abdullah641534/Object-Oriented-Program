@@ -1,0 +1,7 @@
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\bin\Debug\Challenge3.exe.config
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\bin\Debug\Challenge3.exe
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\bin\Debug\Challenge3.pdb
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\obj\Debug\Challenge3.csproj.AssemblyReference.cache
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\obj\Debug\Challenge3.csproj.CoreCompileInputs.cache
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\obj\Debug\Challenge3.exe
+D:\Abdullah sajjad\Semester 2\OOP\Week10 Task\Challenge3\Challenge3\obj\Debug\Challenge3.pdb
