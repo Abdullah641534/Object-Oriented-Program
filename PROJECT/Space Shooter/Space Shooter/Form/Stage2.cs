@@ -126,28 +126,49 @@ namespace Space_Shooter
         }
 
         // PLAYER MOVEMENT
+
+        // PLAYER MOVEMENT
         private void Stage2_KeyDown(object sender, KeyEventArgs e)
         {
             if (gameOver || stageCompleted)
                 return;
 
-            if (e.KeyCode == Keys.Left && picPlayer.Left > 0)
-                picPlayer.Left -= playerSpeed;
+            int newLeft = picPlayer.Left;
+            int newTop = picPlayer.Top;
 
-            if (e.KeyCode == Keys.Right &&
-                picPlayer.Right < this.ClientSize.Width)
-                picPlayer.Left += playerSpeed;
+            if (e.KeyCode == Keys.Left)
+                newLeft -= playerSpeed;
 
-            if (e.KeyCode == Keys.Up && picPlayer.Top > 0)
-                picPlayer.Top -= playerSpeed;
+            if (e.KeyCode == Keys.Right)
+                newLeft += playerSpeed;
 
-            if (e.KeyCode == Keys.Down &&
-                picPlayer.Bottom < this.ClientSize.Height)
-                picPlayer.Top += playerSpeed;
+            if (e.KeyCode == Keys.Up)
+                newTop -= playerSpeed;
 
+            if (e.KeyCode == Keys.Down)
+                newTop += playerSpeed;
+
+            // SCREEN BOUNDARIES CHECK
+            if (newLeft < 0)
+                newLeft = 0;
+
+            if (newLeft + picPlayer.Width > this.ClientSize.Width)
+                newLeft = this.ClientSize.Width - picPlayer.Width;
+
+            if (newTop < 0)
+                newTop = 0;
+
+            if (newTop + picPlayer.Height > this.ClientSize.Height)
+                newTop = this.ClientSize.Height - picPlayer.Height;
+
+            // APPLY NEW POSITION
+            picPlayer.Location = new Point(newLeft, newTop);
+
+            // FIRE BULLET
             if (e.KeyCode == Keys.Space)
                 FireBullet();
         }
+
 
         // PLAYER FIRE
         private void FireBullet()
